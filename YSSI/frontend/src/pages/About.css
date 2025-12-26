@@ -1,0 +1,477 @@
+/* About page styles inspired by GitHub repository */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap');
+
+.about-hero {
+  background: linear-gradient(135deg, #0a253b 0%, #1a365d 50%, #2d5a87 100%);
+  padding: 8rem 0 4rem 0;
+  margin-top: -80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 30% 40%, rgba(0, 188, 212, 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 70% 70%, rgba(0, 188, 212, 0.2) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-content {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-title {
+  font-family: 'Roboto', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.about-container {
+  margin-bottom: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.mission-section {
+  padding: 6rem 0;
+  background: white;
+}
+
+.section-title {
+  font-family: 'Roboto', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #0a253b;
+  margin-bottom: 2rem;
+}
+
+.mission-content {
+  padding: 2rem 0;
+}
+
+.mission-text {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #495057;
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+.mission-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  min-height: 300px;
+}
+
+.mission-icon {
+  font-size: 12rem;
+  color: #00bcd4;
+  opacity: 0.8;
+  filter: drop-shadow(4px 4px 8px rgba(0, 188, 212, 0.2));
+}
+
+.values-section {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.value-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+  background: white;
+}
+
+.value-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.value-icon {
+  font-size: 3rem;
+  color: #00bcd4;
+  margin-bottom: 1.5rem;
+}
+
+.value-card h4 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0a253b;
+  margin-bottom: 1rem;
+}
+
+.value-card p {
+  font-family: 'Quicksand', sans-serif;
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+.impact-section {
+  padding: 6rem 0;
+  background: white;
+}
+
+.impact-card {
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0a253b 0%, #1a365d 100%);
+  color: white;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.impact-stat {
+  padding: 2rem 1rem;
+}
+
+.impact-icon {
+  font-size: 3rem;
+  color: #00bcd4;
+  margin-bottom: 1rem;
+}
+
+.impact-stat h3 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: white;
+}
+
+.impact-stat p {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.1rem;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.features-section {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.feature-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: #00bcd4;
+  flex-shrink: 0;
+  margin-top: 0.5rem;
+}
+
+.feature-content h4 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #0a253b;
+  margin-bottom: 1rem;
+}
+
+.feature-content p {
+  font-family: 'Quicksand', sans-serif;
+  color: #6c757d;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.cta-section {
+  padding: 6rem 0;
+  background: white;
+}
+
+.cta-card {
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0a253b 0%, #1a365d 100%);
+  color: white;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  padding: 2rem;
+}
+
+.cta-card h2 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: white;
+}
+
+.cta-text {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2.5rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.cta-button.primary {
+  background: #00bcd4;
+  color: white;
+  border-color: #00bcd4;
+}
+
+.cta-button.primary:hover {
+  background: transparent;
+  color: #00bcd4;
+  border-color: #00bcd4;
+  transform: translateY(-2px);
+}
+
+.cta-button.secondary {
+  background: transparent;
+  color: white;
+  border-color: white;
+}
+
+.cta-button.secondary:hover {
+  background: white;
+  color: #0a253b;
+  transform: translateY(-2px);
+}
+
+.about-footer {
+  background: linear-gradient(135deg, #0a253b 0%, #1a365d 100%);
+  color: white;
+  padding: 4rem 0 2rem 0;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.footer-section h5 {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #00bcd4;
+}
+
+.footer-section p {
+  font-family: 'Quicksand', sans-serif;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #00bcd4;
+  transform: translateY(-2px);
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-family: 'Quicksand', sans-serif;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #00bcd4;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom p {
+  font-family: 'Quicksand', sans-serif;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+    padding: 0 1rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .mission-section,
+  .values-section,
+  .impact-section,
+  .features-section,
+  .cta-section {
+    padding: 4rem 0;
+  }
+
+  .mission-content {
+    text-align: center;
+    padding: 1rem 0;
+  }
+
+  .mission-icon {
+    font-size: 8rem;
+  }
+
+  .feature-item {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+  }
+
+  .feature-icon {
+    margin-top: 0;
+    align-self: center;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cta-button {
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .about-container {
+    padding: 0 0.5rem;
+  }
+
+  .mission-icon {
+    font-size: 6rem;
+  }
+
+  .value-card,
+  .feature-item {
+    margin-bottom: 1rem;
+  }
+
+  .impact-stat {
+    padding: 1.5rem 0.5rem;
+  }
+
+  .impact-stat h3 {
+    font-size: 2rem;
+  }
+
+  .cta-card {
+    padding: 1.5rem;
+  }
+
+  .cta-card h2 {
+    font-size: 1.8rem;
+  }
+}
